@@ -26,6 +26,8 @@ The best way to edit and collaborate on notebooks in this repository is to use g
 
     `jupyter lab`
 
+> Henceforth, whenever you wish to work on the ENGN3903 notebooks you need to open Anaconda prompt, change to your working directory, and run `conda activate gee`, followed by `jupyter lab` to launch juypterlab in the virtual environment.
+
 ## Start working with git:
 
 To get your own copy of the repository:
@@ -37,7 +39,7 @@ To get your own copy of the repository:
     `git clone https://github.com/nicolasyounes/engn3903.git`
 
 
-3. Enter the notebooks directory by typing:
+3. You will now see a new folder called `engn3903`. Enter the notebooks directory by typing:
 
     `cd engn3903`
 
@@ -56,7 +58,7 @@ However, it is worth using `git pull` regularly to keep your repository up to da
 
     `git status`
 
-2. Add the files you want to commit by typing `git add` followed by the filenames you want to add (or `git add -u` to add everything that git is already tracking (in the case of editing notebooks that already exists in the repo))
+2. Add the files you want to commit by typing `git add` followed by the filenames you want to add (or `git add -u` to add everything that git is already tracking (in the case of editing notebooks that already exist in the repo))
 
     `git add week2/new_notebook.ipynb`
 
