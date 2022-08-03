@@ -1,6 +1,6 @@
 # Guide to using git
 
-The best way to edit and collaborate on notebooks in this repository is to use git. This guide provides a quick tutorial for setting up a project with git, creating your own branch for editing/creating notebook, and creating pull requests on github.
+The best way to edit and collaborate on notebooks in this repository is to use git. This guide provides a quick tutorial for setting up a project with git, creating your own branch for editing/creating notebooks, and creating pull requests on github so your edits can become part of the repository.
 
 ## Required Software
 * Git (available to install from ANU’s software centre)
